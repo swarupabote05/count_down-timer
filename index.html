@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Countdown Timer</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="alarm_style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>⏳ Countdown Timer</h1>
+      <p class="subtitle">Set your time and get ready!</p>
+    </div>
+
+    <div class="info-section">
+      <p><strong>📝 How to Use:</strong></p>
+      <p>Enter the number of seconds and click <strong>Start</strong> to begin the countdown</p>
+    </div>
+
+    <div class="input-section">
+      <input type="number" id="seconds" placeholder="Enter seconds" min="1">
+      <div class="button-group">
+        <button class="btn start-btn" onclick="startCountdown()">▶ Start</button>
+        <button class="btn pause-btn" onclick="pauseCountdown()">⏸ Pause</button>
+        <button class="btn reset-btn" onclick="resetCountdown()">↻ Reset</button>
+      </div>
+    </div>
+
+    <div class="display-section">
+      <h2 id="display" class="timer-display">00:00</h2>
+      <p id="status" class="status-text">Ready to start</p>
+    </div>
+
+    <div class="stats-section">
+      <div class="stat-card">
+        <p><strong>⏰ Total Time:</strong></p>
+        <p id="totalTime" class="stat-value">0 sec</p>
+      </div>
+      <div class="stat-card">
+        <p><strong>⚡ Time Left:</strong></p>
+        <p id="timeLeft" class="stat-value">0 sec</p>
+      </div>
+    </div>
+
+    <div class="info-box">
+      <p><strong>💡 Features:</strong></p>
+      <ul>
+        <li>Real-time countdown display</li>
+        <li>Pause and resume functionality</li>
+        <li>Audio alert when time's up</li>
+        <li>Clean and colorful interface</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="alarm_script.js"></script>
+</body>
+</html>
